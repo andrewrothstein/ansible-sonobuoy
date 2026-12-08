@@ -49,7 +49,7 @@ dl_ver() {
     dl "$ver" "$lchecksums" windows amd64
 }
 
-for v in "${@:-0.57.5}"
+for v in "${@:-0.57.6}"
 do
     dl_ver "$v"
 done

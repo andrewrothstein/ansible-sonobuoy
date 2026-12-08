@@ -1,6 +1,6 @@
 ---
 # defaults file for sonobuoy
-sonobuoy_ver: 0.57.5
+sonobuoy_ver: 0.57.6
 sonobuoy_arch_map:
   386: 386
   aarch64: arm64
@@ -245,3 +245,23 @@ sonobuoy_checksums:
     windows_386: sha256:5da31db5ea05279377ab00ef26d9534aeeae671f920a65d80aff9acdd2705b40
     # https://github.com/vmware-tanzu/sonobuoy/releases/download/v0.57.5/sonobuoy_0.57.5_windows_amd64.tar.gz
     windows_amd64: sha256:041500d35af9720cb8e0ec3584b32243e6555c1e7413caadf9ddb8c336354f63
+  # https://github.com/vmware-tanzu/sonobuoy/releases/download/v0.57.6/sonobuoy_0.57.6_checksums.txt
+  '0.57.6':
+    # https://github.com/vmware-tanzu/sonobuoy/releases/download/v0.57.6/sonobuoy_0.57.6_darwin_amd64.tar.gz
+    darwin_amd64: sha256:c49819e650d254d879b1548f56934351440b4a6b4227eee13b659c5a7fb711f0
+    # https://github.com/vmware-tanzu/sonobuoy/releases/download/v0.57.6/sonobuoy_0.57.6_darwin_arm64.tar.gz
+    darwin_arm64: sha256:9985cd36c4f3477bc35cf0819421dde9bf4a6b6648b18bd16e34467257b1a1fb
+    # https://github.com/vmware-tanzu/sonobuoy/releases/download/v0.57.6/sonobuoy_0.57.6_linux_386.tar.gz
+    linux_386: sha256:0d55c3becb7216e3aa0f028974c53bfe12093792f6f72c09b8879287df02900e
+    # https://github.com/vmware-tanzu/sonobuoy/releases/download/v0.57.6/sonobuoy_0.57.6_linux_amd64.tar.gz
+    linux_amd64: sha256:eb770597eb2ea24e3c17f2dce846f7bd3c94e109c5cc180a77b3bfbcbd9d4e3e
+    # https://github.com/vmware-tanzu/sonobuoy/releases/download/v0.57.6/sonobuoy_0.57.6_linux_arm64.tar.gz
+    linux_arm64: sha256:d873c48c05d54ede7a70618acf98a62e6ded4e65400e41bc912f8dbd20d8c5dc
+    # https://github.com/vmware-tanzu/sonobuoy/releases/download/v0.57.6/sonobuoy_0.57.6_linux_ppc64le.tar.gz
+    linux_ppc64le: sha256:5778e292d4d9de5177217ecb8acd8ace002aba3050ad1eeab09ada6214aaef53
+    # https://github.com/vmware-tanzu/sonobuoy/releases/download/v0.57.6/sonobuoy_0.57.6_linux_s390x.tar.gz
+    linux_s390x: sha256:248d9f912a84dee4e35cc1413de1a1ef27c183ba76d592ed6ef45d3d239dff1b
+    # https://github.com/vmware-tanzu/sonobuoy/releases/download/v0.57.6/sonobuoy_0.57.6_windows_386.tar.gz
+    windows_386: sha256:5261894b43c14df4f99d7357c9c111108c4dd04650fa7a570e6f47d0f53a65bd
+    # https://github.com/vmware-tanzu/sonobuoy/releases/download/v0.57.6/sonobuoy_0.57.6_windows_amd64.tar.gz
+    windows_amd64: sha256:b1223ed0df5e5ad09417c5de6e4541230a1bf89e6f79a3f64ca20c89bd821737
